@@ -1,0 +1,6 @@
+.direnv/
+*.o
+*.img
+out/
+**/logs.txt
+**/main
